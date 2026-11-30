@@ -1,3 +1,4 @@
+
 # Manual do Usuário — Repeteco
 
 ## 1. Apresentação
@@ -24,7 +25,7 @@ Para utilizar o Repeteco, é necessário possuir uma conta cadastrada no sistema
 4. Crie uma senha que atenda aos requisitos apresentados pelo sistema.
 5. Finalize o cadastro.
 
-![alt text](<Criar conta.png>)
+![alt text](imagens-manual/Criar%20conta.png)
 
 Após concluir o cadastro, você poderá acessar o sistema utilizando suas credenciais.
 
@@ -36,7 +37,7 @@ Se você já possui uma conta, siga os passos abaixo para entrar no Repeteco:
 2. Informe seu e-mail e sua senha.
 3. Clique no botão para entrar.
 
-![alt text](Login.png)
+![alt text](imagens-manual/Login.png)
 
 Caso os dados estejam corretos, você será direcionado para a área correspondente ao seu perfil.
 
@@ -52,13 +53,13 @@ Caso tenha esquecido sua senha, é possível solicitar a recuperação de acesso
 4. Informe o código recebido.
 5. Crie uma nova senha seguindo os requisitos apresentados.
 
-![alt text](<recuperar senha.png>)
+![alt text](imagens-manual/recuperar%20senha.png)
 
 ### 2.4 Acessando o perfil
 
 Após entrar no sistema, você poderá consultar as informações associadas à sua conta por meio da área de perfil.
 
-![alt text](Perfil.png)
+![alt text](imagens-manual/Perfil.png)
 
 ### 2.5 Saindo do sistema
 
@@ -67,7 +68,7 @@ Para encerrar seu acesso ao Repeteco:
 1. Localize a opção de sair do sistema.
 2. Clique nela para encerrar sua sessão.
 
-![alt text](Sair.png)
+![alt text](imagens-manual/Sair.png)
 
 
 ## 3. Perfil Atleta/Usuário
@@ -83,9 +84,9 @@ Para encontrar uma quadra e consultar seus replays:
 3. Escolha a arena que deseja consultar.
 4. Selecione a quadra disponível.
 
-![alt text](Inicio.png)
+![alt text](imagens-manual/Inicio.png)
 
-![alt text](<selecao de arena.png>)
+![alt text](imagens-manual/selecao%20de%20arena.png)
 
 ### 3.2 Buscando replays
 
@@ -95,9 +96,9 @@ Após selecionar a quadra, você poderá procurar os vídeos registrados.
 2. Selecione o horário desejado, conforme as opções disponíveis.
 3. Consulte os vídeos encontrados.
 
-![alt text](quadras.png)
+![alt text](imagens-manual/quadras.png)
 
-![alt text](Resultados.png)
+![alt text](imagens-manual/Resultados.png)
 
 Os resultados apresentados correspondem aos vídeos disponíveis para a quadra e o período selecionados.
 
@@ -109,7 +110,7 @@ Quando encontrar o vídeo desejado:
 2. Clique na opção de visualização.
 3. Aguarde o carregamento do vídeo.
 
-![alt text](<Desktop - 20.png>)
+![alt text](imagens-manual/Desktop%20-%2020.png)
 
 Assim, você poderá assistir ao momento registrado antes de realizar o download.
 
@@ -121,7 +122,7 @@ Se quiser guardar o vídeo no seu dispositivo:
 2. Clique na opção de download.
 3. Aguarde o processamento e o início do download.
 
-![alt text](<Desktop - 20-1.png>)
+![alt text](imagens-manual/Desktop%20-%2020-1.png)
 
 O vídeo poderá ser salvo no seu dispositivo, conforme o comportamento do navegador utilizado.
 
@@ -133,12 +134,12 @@ Caso queira gerenciar uma arena no Repeteco, você poderá solicitar a mudança 
 2. Preencha as informações solicitadas sobre você e a arena.
 3. Envie a solicitação.
 
-![alt text](solicitacao.png)
-![alt text](<Desktop - 5.png>)
-![alt text](<Desktop - 6.png>)
-![alt text](<Desktop - 7.png>)
-![alt text](<Desktop - 8.png>)
-![alt text](<Desktop - 9.png>)
+![alt text](imagens-manual/solicitacao.png)
+![alt text](imagens-manual/Desktop%20-%205.png)
+![alt text](imagens-manual/Desktop%20-%206.png)
+![alt text](imagens-manual/Desktop%20-%207.png)
+![alt text](imagens-manual/Desktop%20-%208.png)
+![alt text](imagens-manual/Desktop%20-%209.png)
 
 
 Após o envio, sua solicitação ficará aguardando a análise e aprovação do administrador.
@@ -155,7 +156,7 @@ O perfil Cliente/Gestor de Quadra permite administrar as informações da arena,
 
 Após ter seu acesso como organizador aprovado, você poderá acessar o painel de gerenciamento.
 
-![alt text](administrador.png)
+![alt text](imagens-manual/administrador.png)
 
 Nesse painel, estarão disponíveis as funcionalidades relacionadas ao gerenciamento da arena.
 
@@ -170,7 +171,7 @@ O gestor pode cadastrar e administrar as quadras vinculadas à sua arena.
 3. Preencha as informações solicitadas.
 4. Salve o cadastro.
 
-![alt text](<Gerencia de quadras.png>)
+![alt text](imagens-manual/Gerencia%20de%20quadras.png)
 
 Na listagem, você poderá visualizar as quadras cadastradas e acessar as opções de gerenciamento disponíveis.
 
@@ -183,7 +184,7 @@ Caso seja necessário remover uma quadra:
 2. Selecione a opção de exclusão.
 3. Confirme a ação, caso o sistema solicite.
 
-![alt text](<excluir quadras.png>)
+![alt text](imagens-manual/excluir%20quadras.png)
 
 ### 4.3 Gerenciando câmeras
 
@@ -195,13 +196,13 @@ O gestor também pode administrar as câmeras vinculadas às quadras da arena.
 2. Vincule a câmera à quadra correspondente, conforme as opções disponíveis.
 3. Salve o cadastro.
 
-![alt text](<Desktop - 11.png>)
+![alt text](imagens-manual/Desktop%20-%2011.png)
 
 #### Consultando câmeras
 
 Na área de câmeras, você poderá consultar os dispositivos cadastrados e suas informações.
 
-![alt text](<Desktop - 4.png>)
+![alt text](imagens-manual/Desktop%20-%204.png)
 
 ### 4.4 Gerenciando patrocinadores
 
@@ -215,7 +216,7 @@ O Repeteco permite cadastrar patrocinadores para que suas marcas sejam associada
 4. Insira a imagem ou logotipo, quando solicitado.
 5. Salve o cadastro.
 
-![alt text](<cadastrar patrocinador.png>)
+![alt text](imagens-manual/cadastrar%20patrocinador.png)
 
 
 ### 4.5 Consultando vídeos
@@ -226,7 +227,7 @@ O gestor pode acessar os vídeos vinculados às quadras sob sua responsabilidade
 2. Localize os vídeos disponíveis.
 3. Consulte as informações e as opções de visualização.
 
-![alt text](videos.png)
+![alt text](imagens-manual/videos.png)
 
 ### 4.6 Excluindo vídeos
 
@@ -236,7 +237,7 @@ Caso seja necessário remover um vídeo manualmente:
 2. Selecione a opção de exclusão.
 3. Confirme a remoção, caso solicitado.
 
-![alt text](removervideos.png)
+![alt text](imagens-manual/removervideos.png)
 
 A exclusão manual de vídeos é permitida ao cliente responsável, respeitando as regras de acesso do sistema.
 
@@ -250,7 +251,7 @@ O administrador é responsável por analisar as solicitações enviadas pelos us
 
 Após entrar no sistema com o perfil de administrador, acesse a área destinada à análise das solicitações de organizador.
 
-![alt text](admin-1.png)
+![alt text](imagens-manual/admin-1.png)
 
 ### 5.2 Analisando uma solicitação
 
@@ -262,7 +263,7 @@ Para analisar uma solicitação:
 4. Verifique se os dados estão corretos e se atendem aos requisitos.
 5. Caso esteja tudo correto, aprove a solicitação. Caso contrário, rejeite-a, conforme as opções disponíveis no sistema.
 
-![alt text](<Desktop - 15.png>)
+![alt text](imagens-manual/Desktop%20-%2015.png)
 
 Após a aprovação, o usuário poderá acessar as funcionalidades correspondentes ao perfil de organizador. Caso a solicitação seja rejeitada, o acesso como organizador não será concedido.
 
