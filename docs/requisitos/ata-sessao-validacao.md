@@ -3,8 +3,8 @@
 ---
 
 **Projeto:** Repeteco  
-**Data**: 18/11/2026  
-**Horário:** 8:00 horário de Brasília  
+**Data**: 03/12/2026  
+**Horário:** 14:00 horário de Brasília  
 **Local:** Google Meet
 
 1. **Participantes**
@@ -12,8 +12,7 @@
 ---
 
 Rick Farias \- QA  
-Kaik Oliveira \- Frontend  
-Laryssa Rodrigues \- Design  
+Anthony Bezerra \- Requisitos  
 Flávio Renan \- Cliente
 
 2. **Objetivo da Reunião**
@@ -30,18 +29,23 @@ Durante a reunião, foram demonstradas e testadas as seguintes funcionalidades e
 
 | Módulo / Funcionalidade | Status | Observações do Cliente |
 | :---- | :---- | :---- |
-| Planilha com materiais a ser utilizadas | Aprovado | Sem ressalvas. |
-| Rotas de acesso ao vídeos | Aprovado | Sem ressalvas. |
-| Rotas para dashboard de cliente | Aprovado  | Sem ressalvas |
+| Visualização e download dos vídeos | Aprovado | Sem ressalvas. |
+| Busca de quadras e arenas | Aprovado | Sem ressalvas. |
+| Apresentação do quadro de cadastro de patrocinadores | Aprovado  | Sem ressalvas |
 
 | Explicação lógica das aprovações de gestor de quadra | Aprovado | Sem ressalvas. |
 | :---- | :---- | :---- |
-| Apresentação do quadro de cadastro de patrocinadores | Aprovado  | Sem ressalvas |
+| Apresentação da lógica de hierarquia de patrocinadores | Aprovado | Sem ressalvas. |
+|  |  |  |
 
 4.  **Pendências e ajustes**
 
 ---
 
-**4.1** Entrega do site no ar com todas as funcionalidades  \- Data:\[11/12/2026\]  
-**4.2** Instalação física em Catunda \- Data: a marcar, devido ao atraso do material
+**4.1** Entrega do site no ar com todas as funcionalidades  \- Data:\[11/12/2026\]
 
+**4.2** Instalação física em Catunda \- Data: dia 11/12/2026
+
+Link para gravação da reunião no google drive:
+
+[reuniao-com-cliente-repeteco.mp4](https://drive.google.com/file/d/19jUj8xCzLsrDE9Pf2twU5GGclMbXy0lw/view?usp=sharing)
