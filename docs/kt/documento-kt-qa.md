@@ -121,7 +121,7 @@ A validação em máquina limpa consiste em subir toda a infraestrutura e execut
    ```bash
    cp .env.example .env
    ```
-   *Certifique-se de que `NODE_ENV=developmetn`, `CORS_ORIGINS` e `TRUSTED_ORIGINS` contenham `http://localhost:5173,http://localhost:3000` e que `CRON_SECRET` esteja preenchido.*
+   *Certifique-se de que `NODE_ENV=development`, `CORS_ORIGINS` e `TRUSTED_ORIGINS` contenham `http://localhost:5173,http://localhost:3000` e que `CRON_SECRET` esteja preenchido.*
 
 3. **Subir os Containers e Limpar Volumes Antigos**:
    ```bash
