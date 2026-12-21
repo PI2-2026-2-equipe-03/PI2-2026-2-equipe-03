@@ -25,7 +25,7 @@ O sistema foi arquitetado para suportar  a três classes de usuário, cada um co
 ##    **3\. Segurança e Regras de Negócio em Destaque**
 
 * **Proteção contra Força Bruta:** Contas são temporariamente bloqueadas por 15 minutos após 5 tentativas falhas de login.  
-* **Sessões Seguras:** O sistema realiza o logout automático após 30 minutos de inatividade do usuário.  
+* **Sessões Seguras:** O sistema realiza o logout automático após 30 minutos de inatividade quando o usuário não marca "Lembrar de mim"; com a opção, a sessão dura 7 dias renovados pelo uso.  
 * **Recuperação de Acesso Segura:** O código de recuperação de senha via e-mail ou SMS expira em 10 minutos, com limite de tentativas.  
 * **Senhas Fortes:** É exigido um padrão de alta segurança para senhas (mínimo de 8 caracteres, mesclando letras maiúsculas, minúsculas, números e caracteres especiais).
 

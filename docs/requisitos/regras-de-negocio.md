@@ -62,11 +62,12 @@ Este documento especifica as Regras de Negócio do sistema, definindo as políti
 RN-06 \- Logout automático por sessão   
 	
 
-* **Descrição:** Usuário sem atividades no período de 30 minutos terão que logar novamente  
+* **Descrição:** Sem a opção "Lembrar de mim", o usuário sem atividade por 30 minutos precisa logar novamente. Com a opção marcada (o padrão do login), a sessão dura 7 dias e é renovada a cada dia de uso.  
 * **Política Operacional:**  
-  1. Token de acesso é criado automaticamente após alguma atividade  
-  2. Depois de 30 minutos passados é feito o logout na conta  
-  3. Se o usuário fizer qualquer operação no sistema, a contagem do token é reiniciada  
+  1. A sessão é criada no login, com ou sem "Lembrar de mim"  
+  2. Sem "Lembrar de mim": depois de 30 minutos sem nenhuma operação é feito o logout na conta; qualquer operação reinicia a contagem  
+  3. Com "Lembrar de mim": a sessão vale 7 dias, sobrevive ao fechamento do navegador e cada dia de uso estende o prazo por mais 7 dias  
+  4. "Sair" encerra a sessão imediatamente nos dois casos  
 * **Requisitos Vinculados:** RF-02 (login de Usuário)
 
 ---
